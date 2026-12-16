@@ -47,7 +47,6 @@ To understand and implement various data structures and algorithms using C++ and
 - A3_Trees
 - A4_Graph_Representation
 - A5_Sorting_Algorithms
-- A6_[Folder_Name]
 
 ## Author
 BTech CSE Student
